@@ -17,6 +17,7 @@ public class NoteCounterWindow extends JFrame {
     public NoteCounterWindow(NoteStore store) {
         super("Note Counter");
         this.store = store;
+        setTitle("Note Counter (" + store.getNotes().size() + " notes)");
         JButton countButton = new JButton("Count words");
         countButton.addActionListener(e -> countWords());
         JPanel panel = new JPanel();
