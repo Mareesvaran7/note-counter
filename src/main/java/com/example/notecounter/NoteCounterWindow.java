@@ -30,7 +30,7 @@ public class NoteCounterWindow extends JFrame {
         counter.count(store.getNotes(), new WordCounter.Listener() {
             @Override
             public void onDone(int words) {
-                result.setText("Words: " + words);
+                result.setText("Words: " + words + " (average " + words / store.getNotes().size() + " per note)");
             }
 
             @Override
