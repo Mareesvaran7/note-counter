@@ -18,7 +18,7 @@ public class WordCounter {
     }
 
     /** Counts the words and reports the result to the listener. */
-    public void count(List<String> notes, Listener listener) {
+    public void countAll(List<String> notes, Listener listener) {
         int words = 0;
         try {
             for (String note : notes) {
